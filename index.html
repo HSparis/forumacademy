@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>トップページ - フォーラム情報アカデミー専門学校</title>
+    <link rel="stylesheet" href="css/loading.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Loading -->
+<div id="loader">
+    <div class="loading">
+        <img src="images/logo.png" class="logo" alt="Loader Logo">
+        <div class="text">
+            Loading<span>.</span><span>.</span><span>.</span>
+        </div>
+    </div>
+</div>
+
+<!-- Header -->
+<header class="header">
+    
+    <div class="logo-area">
+        <img src="images/img_logo01.png" alt="フォーラム情報アカデミー専門学校 ロゴ">
+    </div>
+    
+    <nav class="main-nav">
+        
+        <div class="dropdown">
+            <a href="#" data-i18n="nav_job">就職</a>
+            <div class="dropdown-menu">
+                <a href="#" data-i18n="drop_job_stats">高い就職実績</a>
+                <a href="#" data-i18n="drop_job_support">就職サポート体制</a>
+                <a href="#" data-i18n="drop_job_dest">主な就職先</a>
+                <a href="#" data-i18n="drop_job_company">企業インタビュー</a>
+                <a href="#" data-i18n="drop_job_grad">卒業生インタビュー</a>
+            </div>
+        </div>
+
+        <a href="#" data-i18n="nav_it">グローバルITコース</a>
+        <a href="#" data-i18n="nav_campus">キャンパスライフ</a>
+        
+        <div class="dropdown">
+            <a href="#" data-i18n="nav_entry">エントリー</a>
+            <div class="dropdown-menu">
+                <a href="#" class="dropdown-item" data-i18n="drop_entry_flow">出願から合格までの流れ</a>
+                <a href="#" class="dropdown-item" data-i18n="drop_entry_pre">入学前サポート</a>
+                <a href="#" class="dropdown-item" data-i18n="drop_entry_schools">指定校一覧</a>
+                <a href="#" class="dropdown-item" data-i18n="drop_entry_fees">学費について</a>
+                <a href="#" class="dropdown-item" data-i18n="drop_entry_guide">募集要項</a>
+                <a href="http://localhost:5173/" class="dropdown-item" data-i18n="drop_entry_alumni">学生エリア</a>
+            </div>
+        </div>
+
+        <a href="#" data-i18n="nav_company">企業の方へ</a>
+    </nav>
+
+    <div class="header-right-block">
+        <div class="contact-container">
+            <span data-i18n="nav_contact_sub">お気軽にご相談ください！</span>
+            <a class="contact" href="#" data-i18n="nav_contact">お問い合わせ</a>
+        </div>
+
+        <div class="social">
+            <a href="https://www.instagram.com/forum.information.academy/?hl=ja" target="_blank">
+                <img src="images/icn_instagram.png" alt="Instagram">
+            </a>
+            <a href="https://www.facebook.com/foruminfomationacademy/" target="_blank">
+                <img src="images/icn_facebook.png" alt="Facebook">
+            </a>
+            <a href="https://x.com/Forum_Ryugaku" target="_blank">
+                <img src="images/icn_twitter.png" alt="Twitter">
+            </a>
+        </div>
+
+        <div class="language">
+            <button id="lang-modal-trigger">
+                🌐 <span>日本語</span>
+            </button>
+        </div>
+    </div>
+
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+        <div class="carousel-slide active" style="background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('images/img_top_mv01.jpg');"></div>
+        <div class="carousel-slide" style="background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('images/hero.jpg');"></div>
+        <div class="carousel-slide" style="background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('images/sensei.jpg');"></div>
+    </div>
+
+    <div class="hero-content">
+        <div class="top-block">
+            <h1 data-i18n="hero_title">あなたの生活もフルサポート</h1>
+            <h2 data-i18n="hero_subtitle">日本で「夢」を叶えるなら</h2>
+        </div>
+
+        <div class="bottom-block">
+            <h3 data-i18n="hero_school_name">フォーラム情報アカデミー専門学校</h3>
+            
+            <div class="cta-box">
+                <a href="#" class="line-btn">
+                    <span data-i18n="hero_line_btn">公式LINEの登録はこちら</span>
+                </a>
+                <p class="line-text" data-i18n="hero_line_text">公式LINE登録後、エントリーフォームをお送りします！</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="intro-section">
+    <div class="intro-header">
+        <h2 data-i18n="intro_title" style="font-size: 44px;">フォーラム情報アカデミー専門学校への進学</h2>
+        <h3 data-i18n="intro_subtitle" style="font-size: 44px;">それはあなたの「夢」の入口</h3>
+    </div>
+
+    <p class="intro-description" data-i18n="intro_desc">
+        あなたの中には、どんな「夢」がありますか？その未来の「夢を叶えた自分」に繋がる道が、FORUMにはきっとあります。グローバルな仲間達との「出会い」、机上の勉強だけでないたくさんの「体験」、すべてが、「夢」へと繋がっています。さぁ、「夢」を叶えましょう！</p>
+    <div class="intro-reasons-title">
+        <h2 data-i18n="intro_reasons_title" style="font-size: 44px;">フォーラム情報アカデミー専門学校が選ばれる2つの理由</h2>
+    </div>
+</section>
+
+<section class="reason-section">
+    <div class="reason-banner-full">
+        <div class="reason-banner-content">
+            <div class="reason-badge">
+                <span class="badge-title">選ばれる理由</span>
+                <span class="badge-number">1</span>
+            </div>
+            <h3 class="reason-title" data-i18n="reason1_title">２年間で着実にプロフェッショナルになれる授業</h3>
+        </div>
+    </div>
+
+    <div class="reason-text-container">
+        <p class="reason-text" data-i18n="reason1_desc">
+            FORUMにはIT分野で活躍できる専門技術を2年間で着実に身につけられるカリキュラムがあります。 1年次はITの基礎を習得し、2年次には最大一年間のパートナーシップトレーニングに参加します。        </p>
+    </div>
+</section>
+
+<!-- Pillars Section -->
+<section class="pillars-section">
+    <h2 class="pillars-main-title" data-i18n="pillars_main_title">実学の三本柱</h2>
+
+    <p class="pillars-main-description" data-i18n="pillars_main_desc">
+        FORUMの考える実学とは、最新の技術を身につけ、就職を目指す学生に必要なスキルや習慣を学ぶこと。核心はそれらを実践し活用できることに重きを置いています。多様性が求められる世の中で、自分自身のスキルと未来を切り開くグローバルな人材の育成を目指します。
+    </p>
+
+    <div class="pillars-container">
+        <div class="pillar-card">
+            <div class="pillar-arrow">▼</div>
+            <h3 class="pillar-title" data-i18n="pillar1_title">テクニカルスキル</h3>
+            <p class="pillar-text" data-i18n="pillar1_text">
+                情報エンジニアとしての基礎力を応用できる実践力を、産学連携を通じた研究開発型実習で実学として身につけます。
+            </p>
+        </div>
+
+        <div class="pillar-card">
+            <div class="pillar-arrow">▼</div>
+            <h3 class="pillar-title" data-i18n="pillar2_title">ヒューマンスキル</h3>
+            <p class="pillar-text" data-i18n="pillar2_text">
+                これからの国際社会において求められる人間力を身につけます。
+            </p>
+        </div>
+
+        <div class="pillar-card">
+            <div class="pillar-arrow">▼</div>
+            <h3 class="pillar-title" data-i18n="pillar3_title">ベーススキル</h3>
+            <p class="pillar-text" data-i18n="pillar3_text">
+                社会人として必要となる基礎知識・基礎技術を学びます。
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="reason-section">
+    <div class="reason-banner-full-2">
+        <div class="reason-banner-content">
+            <div class="reason-badge">
+                <span class="badge-title" data-i18n="reason_badge_title">選ばれる理由</span>
+                <span class="badge-number">2</span>
+            </div>
+            <h3 class="reason-title" data-i18n="reason2_title">生活まで学校がフルサポート。<br>だから安心できる！</h3>
+        </div>
+    </div>
+
+    <div class="location-support-div">
+        <h2 class="location-title" data-i18n="location_title">
+            東京から電車で１時間と少しの距離にある新潟で勉強も生活も楽しもう！
+        </h2>
+        <p class="location-description" data-i18n="location_desc">
+            FORUMでは、日本での就職を実現させるためのスキルアップや就職サポートをおこなっていますが、学んでいくためには生活が重要と考えています。あなたの生活の充実のために、入学前からアパートやアルバイト探しなど、日本での生活をサポートします。これらのサポートが卒業生から支持されています。
+        </p>
+    </div>
+</section>
+
+<section class="testimonials-section">
+    <div class="testimonials-container">
+        
+        <div class="testimonials-left">
+            <h2 class="testimonials-main-title" data-i18n="test_main_title">フォーラムを選んだ先輩たちの声</h2>
+            <div class="title-line"></div>
+            <p class="testimonials-sub-desc" data-i18n="test_sub_desc">
+                フォーラム情報アカデミーでのキャンパスライフは、新しい発見と経験に満ちています。日本での夢を叶え、社会で活躍している卒業生たちのリアルな声をご紹介します。
+            </p>
+        </div>
+
+        <div class="testimonials-right">
+            <div class="testimonials-slider-wrapper">
+                <div class="testimonials-track">
+                    
+                    <div class="testimonial-card">
+                        <div class="card-img-box">
+                            <img src="images/student1.png" alt="卒業生 1">
+                            <div class="quote-icon">“</div>
+                        </div>
+                        <div class="card-body">
+                            <p class="testimonial-text" data-i18n="test_student1_text">WA TA FUUUUUUUU...</p>
+                            <a href="#" class="read-more" data-i18n="test_read_more">続きを読む +</a>
+                            <h4 class="student-name" data-i18n="test_student1_name">ルイス</h4>
+                            <p class="student-info"><span data-i18n="test_course_it">グローバルITコース</span> <strong data-i18n="test_grad_label">卒業生</strong></p>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="card-img-box">
+                            <img src="images/student2.png" alt="卒業生 2">
+                            <div class="quote-icon">“</div>
+                        </div>
+                        <div class="card-body">
+                            <p class="testimonial-text" data-i18n="test_student2_text">2024年にグローバルITコースに入学しました。2年目には学校のサポートのおかげで、東京の提携企業でインターンシップを経験することができ、大きな自信になりました！</p>
+                            <a href="#" class="read-more" data-i18n="test_read_more">続きを読む +</a>
+                            <h4 class="student-name" data-i18n="test_student2_name">タオ</h4>
+                            <p class="student-info"><span data-i18n="test_course_it">グローバルITコース</span> <strong data-i18n="test_grad_label">卒業生</strong></p>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="card-img-box">
+                            <img src="images/student3.jpg" alt="卒業生 3">
+                            <div class="quote-icon">“</div>
+                        </div>
+                        <div class="card-body">
+                            <p class="testimonial-text" data-i18n="test_student3_text">授業で基礎をしっかりと学び、それをインターンシップで実践できたことが最大の強みです。しかし、本当の秘密は毎日100行のクリーンコードを書き、Dockerのエラーを求めて10km分のタブを開き続けたことです。代償として髪の毛は全て失いましたが、卒業后すぐにシニアエンジニアの内定をいただくことができました。</p>
+                            <a href="#" class="read-more" data-i18n="test_read_more">続きを読む +</a>
+                            <h4 class="student-name" data-i18n="test_student3_name">ガブリエル 埼玉</h4>
+                            <p class="student-info"><span data-i18n="test_course_it">グローバルITコース</span> <strong data-i18n="test_grad_label">卒業生</strong></p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="testimonials-nav">
+                <button class="nav-arrow prev-arrow" aria-label="前へ">&#10094;</button>
+                <button class="nav-arrow next-arrow" aria-label="次へ">&#10095;</button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="interest-cta-section">
+    <div class="interest-banner">
+        <div class="interest-banner-content">
+            <h2 data-i18n="interest_title">フォーラム情報アカデミー専門学校へ興味を持った方へ</h2>
+        </div>
+    </div>
+
+    <div class="interest-action-area">
+        <p class="sub-invite" data-i18n="interest_sub_invite">＼ さっそくご相談ください！ ／</p>
+        <h3 class="main-invite" data-i18n="interest_main_invite">オンライン・対面説明会実施中！</h3>
+        
+        <a href="#" class="line-official-btn" data-i18n="interest_line_btn">
+            公式LINEの登録はこちら
+        </a>
+    </div>
+
+    <div class="guidelines-box">
+        <h4 class="guidelines-title">
+            <span id="current-academic-year"></span><span data-i18n="guidelines_title">年度入学生用 募集要項</span>
+        </h4>
+        <p class="guidelines-subtext">
+            <span id="current-enrollment-year"></span><span data-i18n="guidelines_subtext">年度入学生用の募集要項です。</span>
+        </p>
+        <a href="#" class="details-btn" data-i18n="guidelines_details_btn">
+            詳しくはこちら
+        </a>
+    </div>
+</section>
+
+<!-- News Section -->
+<section class="news-section">
+    <div class="news-header">
+        <h2 data-i18n="news_main_title">NEWS</h2>
+    </div>
+
+    <div class="news-list">
+        <a href="#" class="news-item">
+            <span class="news-date">2026-06-17</span>
+            <span class="news-title" data-i18n="news_item_1">フォーラム情報アカデミー専門学校 長期休業に関するお知らせ</span>
+        </a>
+        <a href="#" class="news-item">
+            <span class="news-date">2026-03-06</span>
+            <span class="news-title" data-i18n="news_item_2">公式電話番号の変更に関するお知らせ</span>
+        </a>
+        <a href="#" class="news-item">
+            <span class="news-date">2025-12-26</span>
+            <span class="news-title" data-i18n="news_item_3">年末年始の休業期間に関するお知らせ</span>
+        </a>
+        <a href="#" class="news-item">
+            <span class="news-date">2025-12-09</span>
+            <span class="news-title" data-i18n="news_item_4">2025年度の募集受付終了に関するお知らせ</span>
+        </a>
+        <a href="#" class="news-item">
+            <span class="news-date">2025-01-16</span>
+            <span class="news-title" data-i18n="news_item_5">2024年度の募集受付終了に関するお知らせ</span>
+        </a>
+    </div>
+
+    <div class="news-footer">
+        <a href="#" class="view-all-btn" data-i18n="news_view_all">+ 全て見る</a>
+    </div>
+</section>
+
+<section class="individual-briefing-section">
+    <div class="briefing-header">
+        <p class="red-notice" data-i18n="briefing_notice">インターネットで簡単に参加できる！</p>
+        <h2 class="blue-title" data-i18n="briefing_title">個別説明会 実施中!!</h2>
+        <p class="blue-sub" data-i18n="briefing_sub">なんでもご相談ください！</p>
+    </div>
+
+    <div class="briefing-graphic-container">
+        <div class="chat-bubble bubble-green-light bubble-1">
+            <span data-i18n="bubble_classes">授業のこと</span>
+        </div>
+        <div class="chat-bubble bubble-teal-dark bubble-2">
+            <span data-i18n="bubble_fees">学費について</span>
+        </div>
+        <div class="students-photo-box">
+            <img src="images/img_session01.png" alt="フォーラムの留学生たち">
+        </div>
+        <div class="chat-bubble bubble-teal-dark bubble-3">
+            <span data-i18n="bubble_jobs">日本での就職</span>
+        </div>
+        <div class="chat-bubble bubble-green-light bubble-4">
+            <span data-i18n="bubble_support">生活サポート</span>
+        </div>
+    </div>
+
+    <div class="briefing-footer">
+        <a href="#" class="line-official-btn" data-i18n="briefing_line_btn">
+            公式LINEの登録はこちら
+        </a>
+    </div>
+</section>
+
+<footer class="main-footer">
+    <div class="footer-info-col">
+        <div class="footer-info-content">
+            <div class="footer-logo-box">
+                <img src="images/img_logo01.png" alt="フォーラム情報アカデミー専門学校" class="footer-logo-img">
+            </div>
+            <p class="school-corporate-name" data-i18n="footer_corporate">学校法人 実学教育学園</p>
+            <address class="school-address" data-i18n="footer_address">
+                〒950-0901 
+                <br>新潟県新潟市中央区弁天3-1-19</br>
+            </address>
+            <p class="school-contact">
+                TEL: 025-247-6310 / FAX: 025-247-6305
+            </p>
+            <div class="footer-links">
+                <a href="#" data-i18n="footer_policy">サイトポリシー</a>
+                <span class="divider">|</span>
+                <a href="#" data-i18n="footer_privacy">個人情報保護方針</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-map-col">
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3147.271118182939!2d139.0601335!3d37.912443!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5ff4c9ecff055555%3A0x6335a0bf64be0841!2sForum%20Information%20Academy%20Professional%20School!5e0!3m2!1sen!2sjp!4v1710000000000!5m2!1sen!2sjp" 
+            width="100%" 
+            height="100%" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </div>
+</footer>
+
+<!-- Sub Footer (Corporate Bar) -->
+<section class="sub-footer-section">
+    <div class="corporate-links-bar">
+        <div class="corporate-links-container">
+            <!-- Reutilizando as chaves do menu superior -->
+            <a href="#" data-i18n="nav_job">就職</a>
+            <span class="bar-separator">|</span>
+            <a href="#" data-i18n="nav_it">グローバルITコース</a>
+            <span class="bar-separator">|</span>
+            <a href="#" data-i18n="nav_campus">キャンパスライフ</a>
+            <span class="bar-separator">|</span>
+            <a href="#" data-i18n="nav_entry">エントリー</a>
+            <span class="bar-separator">|</span>
+            <a href="#" data-i18n="nav_company">企業の方へ</a>
+            <span class="bar-separator">|</span>
+            <a href="#" data-i18n="nav_contact">お問い合わせ</a>
+        </div>
+    </div>
+
+    <div class="sub-footer-content">
+        <div class="sub-footer-buttons">
+            <a href="#" class="footer-btn btn-donation">
+                <span data-i18n="footer_corporate">学校法人実学教育学園</span>
+                <strong data-i18n="sub_footer_donation">寄付金募集のご案内</strong>
+            </a>
+            <a href="#" class="footer-btn btn-disclosure">
+                <strong data-i18n="sub_footer_disclosure">情報公開</strong>
+            </a>
+        </div>
+
+        <div class="footer-social-media">
+            <a href="#" class="social-link">
+                <img src="images/icn_instagram.png" alt="Instagram">
+            </a>
+            <a href="#" class="social-link">
+                <img src="images/icn_facebook.png" alt="Facebook">
+            </a>
+            <a href="#" class="social-link">
+                <img src="images/icn_twitter.png" alt="X (Twitter)">
+            </a>
+        </div>
+
+        <div class="footer-phone-display">
+            <span class="phone-icon">☎</span>
+            <a href="tel:0252476310" class="phone-number-link">025-247-6310</a>
+        </div>
+
+        <p class="copyright-text">
+            Copyright © Forum Information Academy. All Rights Reserved.
+        </p>
+    </div>
+</section>
+
+<a href="#" class="line-floating-btn" aria-label="公式LINE">
+    <img src="images/line-icon.png" alt="LINE" class="line-float-icon">
+    <span class="line-float-text" data-i18n="hero_line_btn">公式LINEはこちら</span>
+</a>
+
+<div class="ai-assistant-container">
+    <div class="ai-bubble">
+        <p id="ai-text">...</p>
+    </div>
+        <div class="ai-avatar-box">
+        <img src="images/forum_chan_smile.png" id="avatar-smile" class="ai-avatar active" alt="Forum-chan">
+        <img src="images/forum_chan_happy.png" id="avatar-happy" class="ai-avatar" alt="Forum-chan">
+        <img src="images/forum_chan_nice.png" id="avatar-nice" class="ai-avatar" alt="Forum-chan">
+    </div>
+</div>
+
+<!-- Language Selector Pop-up Modal -->
+<div id="language-modal" class="modal-overlay">
+    <div class="modal-card">
+        <button class="modal-close-btn" id="lang-modal-close">&times;</button>
+        
+        <h3 class="modal-title">Select Your Language / 言語選択</h3>
+        <p class="modal-subtitle">Choose your preferred language for a better experience</p>
+        
+        <div class="language-options-grid">
+            <a href="#" class="lang-option active" data-lang="ja">
+                <span class="lang-flag"></span> 日本語
+            </a>
+            <a href="#" class="lang-option" data-lang="en">
+                <span class="lang-flag"></span> English
+            </a>
+            <a href="#" class="lang-option" data-lang="pt">
+                <span class="lang-flag"></span> Portuguese
+            </a>
+            <a href="#" class="lang-option" data-lang="lk">
+                <span class="lang-flag"></span> Sri Lanka
+            </a>
+            <a href="#" class="lang-option" data-lang="np">
+                <span class="lang-flag"></span> Nepalese
+            </a>
+            <a href="#" class="lang-option" data-lang="vn">
+                <span class="lang-flag"></span> Vietnamese
+            </a>
+            <a href="#" class="lang-option" data-lang="mm">
+                <span class="lang-flag"></span> Myanmar
+            </a>
+            <a href="#" class="lang-option" data-lang="mn">
+                <span class="lang-flag"></span> Монголчууд
+            </a>
+            <a href="#" class="lang-option" data-lang="ru">
+                <span class="lang-flag"></span> РУССКИЙ
+            </a>
+            <a href="#" class="lang-option" data-lang="ur">
+                <span class="lang-flag"></span> پاکستانی
+            </a>
+        </div>
+    </div>
+</div>
+
+<script src="js/loading.js"></script>
+<script src="js/script.js"></script>
+<script src="js/languages.js"></script>
+</body>
+</html>
